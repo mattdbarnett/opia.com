@@ -7,14 +7,17 @@
     "build": "cross-env NODE_OPTIONS=--no-deprecation next build",
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
+    "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
     "seed": "cross-env NODE_OPTIONS=--no-deprecation payload run ./seed/index.ts",
     "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
     "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap"
   },
   "dependencies": {
+    "@payloadcms/db-postgres": "^3.94.2",
     "@payloadcms/db-sqlite": "^3.94.2",
     "@payloadcms/next": "^3.94.2",
     "@payloadcms/richtext-lexical": "^3.94.2",
+    "@payloadcms/storage-vercel-blob": "^3.94.2",
     "@payloadcms/ui": "^3.94.2",
     "graphql": "^16.15.0",
     "next": "^16.4.6",
