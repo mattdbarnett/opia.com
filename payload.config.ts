@@ -12,6 +12,7 @@ import { Pages } from "./payload/collections/Pages";
 import { Users } from "./payload/collections/Users";
 import { Footer } from "./payload/globals/Footer";
 import { Header } from "./payload/globals/Header";
+import { seed } from "./seed/content";
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -26,6 +27,19 @@ export default buildConfig({
   },
   collections: [Pages, Media, Users],
   globals: [Header, Footer],
+  endpoints: [
+    {
+      // GET /api/seed while logged in to /admin: loads the starter content on the deployed site, using the
+      // site's own database and Blob token. Does nothing once a homepage exists (add ?reset=true to replace it).
+      path: "/seed",
+      method: "get",
+      handler: async (req) => {
+        if (!req.user) return Response.json({ error: "Log in at /admin first." }, { status: 401 });
+        const reset = new URL(req.url ?? "", "http://x").searchParams.get("reset") === "true";
+        return Response.json({ message: await seed(req.payload, { reset }) });
+      },
+    },
+  ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || "",
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },
