@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html class="no-touch" lang="en-GB" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+     
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KP9VTHX5');</script>
+<!-- End Google Tag Manager -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="https://gmpg.org/xfn/11">
+<link rel="pingback" href="https://www.opia.com/xmlrpc.php">
+	<script>
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+
+        dataLayer.push(arguments);
+
+    }
+
+    gtag("consent", "default", {
+
+        ad_storage: "denied",
+
+        analytics_storage: "denied",
+
+        functionality_storage: "denied",
+
+        personalization_storage: "denied",
+
+        security_storage: "granted",
+
+        wait_for_update: 2000,
+
+    });
+
+    gtag("set", "ads_data_redaction", true);
+    gtag("set", "url_passthrough", true);
+
+</script>
+<!-- Start cookieyes banner --> <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/2a4b7d3d7592b9d6299a4e6d4658562e/script.js"></script> <!-- End cookieyes banner -->
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/5153250.js"></script>
+<!-- End of HubSpot Embed Code -->
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" href="https://www.opia.com/" hreflang="en-GB" />
+<link rel="alternate" href="https://www.opia.com/fr/" hreflang="fr" />
+<link rel="alternate" href="https://www.opia.com/it/" hreflang="it" />
+<link rel="alternate" href="https://www.opia.com/en-us/" hreflang="en-US" />
+<link rel="alternate" href="https://www.opia.com/de/" hreflang="de" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Sales Promotion Agency | Opia</title>
+	<meta name="description" content="Opia, a leading sales promotion agency, offers strategic and tactical sales promotion solutions to boost sales, enhance brand loyalty, and drive long-term customer retention." />
+	<link rel="canonical" href="https://www.opia.com/" />
+	<meta property="og:locale" content="en_GB" />
+	<meta property="og:locale:alternate" content="fr_FR" />
+	<meta property="og:locale:alternate" content="it_IT" />
+	<meta property="og:locale:alternate" content="en_US" />
+	<meta property="og:locale:alternate" content="de_DE" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Sales Promotion Agency | Opia" />
+	<meta property="og:description" content="Opia, a leading sales promotion agency, offers strategic and tactical sales promotion solutions to boost sales, enhance brand loyalty, and drive long-term customer retention." />
+	<meta property="og:url" content="https://www.opia.com/" />
+	<meta property="og:site_name" content="Opia" />
+	<meta property="article:modified_time" content="2026-10-28T16:33:30+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@weareopia" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.opia.com\/","url":"https:\/\/www.opia.com\/","name":"Sales Promotion Agency | Opia","isPartOf":{"@id":"https:\/\/www.opia.com\/#website"},"about":{"@id":"https:\/\/www.opia.com\/#organization"},"datePublished":"2020-07-06T08:09:51+00:00","dateModified":"2026-10-28T16:33:30+00:00","description":"Opia, a leading sales promotion agency, offers strategic and tactical sales promotion solutions to boost sales, enhance brand loyalty, and drive long-term customer retention.","breadcrumb":{"@id":"https:\/\/www.opia.com\/#breadcrumb"},"inLanguage":"en-GB","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.opia.com\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/www.opia.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/www.opia.com\/#website","url":"https:\/\/www.opia.com\/","name":"Opia","description":"Sales Promotion Agency: Insured Promotions, Increased Sales","publisher":{"@id":"https:\/\/www.opia.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.opia.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-GB"},{"@type":"Organization","@id":"https:\/\/www.opia.com\/#organization","name":"Opia","url":"https:\/\/www.opia.com\/","logo":{"@type":"ImageObject","inLanguage":"en-GB","@id":"https:\/\/www.opia.com\/#\/schema\/logo\/image\/","url":"https:\/\/www.opia.com\/wp-content\/uploads\/2020\/07\/opia-red-sq.png","contentUrl":"https:\/\/www.opia.com\/wp-content\/uploads\/2020\/07\/opia-red-sq.png","width":300,"height":300,"caption":"Opia"},"image":{"@id":"https:\/\/www.opia.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/x.com\/weareopia","https:\/\/www.linkedin.com\/company\/opia-ltd"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Opia &raquo; Feed" href="https://www.opia.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Opia &raquo; Comments Feed" href="https://www.opia.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.opia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.opia.com%2F&#038;lang=en" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.opia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.opia.com%2F&#038;format=xml&#038;lang=en" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='jquery.prettyphoto-css' href='https://www.opia.com/wp-content/plugins/wp-video-lightbox/css/prettyPhoto.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='video-lightbox-css' href='https://www.opia.com/wp-content/plugins/wp-video-lightbox/wp-video-lightbox.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='bdt-uikit-css' href='https://www.opia.com/wp-content/plugins/bdthemes-element-pack-lite/assets/css/bdt-uikit.css?ver=3.13.1' media='all' />
+<link rel='stylesheet' id='ep-helper-css' href='https://www.opia.com/wp-content/plugins/bdthemes-element-pack-lite/assets/css/ep-helper.css?ver=5.0.1' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.opia.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5' media='all' />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='pll-language-switcher-css' href='https://www.opia.com/wp-content/plugins/polylang-pro/css/build/language-switcher.min.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='pll-navigation-language-switcher-css' href='https://www.opia.com/wp-content/plugins/polylang-pro/css/build/navigation-language-switcher.min.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='cloudflare-stream-block-style-css-css' href='https://www.opia.com/wp-content/plugins/cloudflare-stream/dist/blocks.style.build.css?ver=1787064723' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='uncodefont-google-css' href='//fonts.googleapis.com/css?family=Raleway:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;subset=latin-ext,latin&#038;ver=2.2.8' media='all' />
+<link rel='stylesheet' id='uncode-style-css' href='https://www.opia.com/wp-content/themes/uncode/library/css/style.css' media='all' />
+<style id="uncode-style-inline-css">
+
+@media (min-width: 960px) { .limit-width { max-width: 1200px; margin: auto;}}
+/*# sourceURL=uncode-style-inline-css */
+</style>
+<link rel='stylesheet' id='uncode-icons-css' href='https://www.opia.com/wp-content/themes/uncode/library/css/uncode-icons.css' media='all' />
+<link rel='stylesheet' id='uncode-custom-style-css' href='https://www.opia.com/wp-content/themes/uncode/library/css/style-custom.css' media='all' />
+<style id="uncode-custom-style-inline-css">
+body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li > a:hover, body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li > a:focus {color:#f1991d !important;}.quote p {font-size:18px;}ol {margin-left:30px !important;}.text-lead ol li {font-size:18px;}.uncode-counter .separator-break.separator-accent {border-color:#fff !important;}.uncode_text_column.iso {margin-top:0px !important;}body.textual-accent-color .post-content>div p:not(.entry-small):not(.panel-title):not(.t-entry-member-social) a:not(.btn) {color:#b0001c!important;}body.textual-accent-color .post-content>div p:not(.entry-small):not(.panel-title):not(.t-entry-member-social) a:not(.btn):hover {color:#f1991d!important;}.panel-title > a {display:block;color:inherit;position:relative;text-align:left;padding:18px 0px 18px 0px;}.counters .uncode-counter {margin-top:0px !important;}.icon-box-heading h3:after {background:#eaeaea !important;}.counters .font-raceway.h1.font-weight-700 {margin-top:0px;}.text-lead, .text-lead > * {margin:26px 0px 0px 0px;}.style-light .btn-default.btn-outline, .style-dark .style-light.style-override .btn-default.btn-outline, .style-dark .style-light .btn-default.btn-outline {color:#102043 !important;background-color:transparent !important;line-height:2;border-color:#102043 !important;}.iso p {font-size:10px !important;margin-top:10px !important;}.uncode-slider .text-lead > * {font-size:18px;}.style-light a {color:#c90035;}.author-info {display:none !important;}body:not(.vc-safe-mode) .shift_y_neg_quad:not(.shift_y_fixed) {margin-top:-126px !important;}.counter-text, .counter-text p {margin:0px 0px 0px 0px;font-size:18px;}.icon-box-heading > * {line-height:1.5em;margin-top:10px;}.icon-box.icon-box-top.icon-media-image:hover {}.double-block-padding {padding:52px;}.menu-horizontal .menu-smart > .mega-menu .mega-menu-inner {padding:17px 0px 27px 0px;width:550px !important;margin-left:200px !important;}.menu-sticky .additional-menu li i {color:#fff !important;font-size:24px;}.is_stuck .additional-menu li i {color:#102043 !important;}.post-media {float:right;display:inline;width:400px;padding-left:30px;padding-bottom:30px;}body[class*=hmenu-]:not(.hormenu-position-right) .menu-borders .navbar-nav:not(.navbar-cta) + .navbar-nav-last > *:first-child {margin:0px 0px 0px 26px;padding:0px 0px 0px 6px;float:right;}.post-content .post-media + * {margin-top:0px;}.submenu-light .menu-horizontal .menu-smart > .mega-menu .mega-menu-inner > li > a {color:#102043;font-weight:bold;}body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li.active > a, body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li a.active, body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li.current-menu-parent > a, body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li.current-menu-ancestor > a, body:not(.menu-force-opacity) .style-dark-override:not(.is_stuck):not(.is_mobile_open).menu-transparent .menu-horizontal-inner > .nav > .menu-smart > li.current-menu-item:not(.menu-item-type-custom) > a {color:#f1991d !important;}.menu-horizontal .menu-smart > .mega-menu .mega-menu-inner {display:table;border-collapse:separate;overflow:hidden;table-layout:fixed;max-width:700px !important;}.btn {display:inline;font-size:12px;border-radius:0px !important;padding:13px 21px 13px 21px !important;}.tmb-light.tmb-color-hr, .tmb-light.el-text hr.separator-reduced, .tmb-light.tmb .t-entry-visual hr, .tmb-light.tmb .t-entry-text hr {border-color:#c90035 !important;}mark {color:#001e45;background-color:#fff;padding:1px 4px;border-radius:2px;font-weight:600;}.menu-horizontal .menu-smart > .mega-menu .mega-menu-inner > li > ul > li > a {padding:7px 9px 7px 9px;}.site-footer a:hover {color:#f1991d !important;}.main-container .row-container .row-parent .double-internal-gutter .uncont > * {margin-top:42px;}.icon-box a:hover {color:#f1991d !important;}.style-dark a:hover {color:#f1991d !important;}.widget-container .widget-title {word-break:break-word;margin:0px 0px 27px 0px;margin-top:0;font-size:30px !important;font-weight:400 !important;text-transform:none !important;letter-spacing:0 !important;}.quad-block-padding {padding:84px;}body:not(.vc-safe-mode) .shift_y_neg_triple:not(.shift_y_fixed) {margin-top:-104px !important;}body.textual-accent-color .post-content>div .style-dark p:not(.entry-small):not(.panel-title):not(.t-entry-member-social) a:not(.btn) {color:#fff !important;text-decoration:underline;}.row-breadcrumb.row-breadcrumb-light .breadcrumb-title {color:#999999;display:none;}.row-breadcrumb .row-parent {padding:15px 0px 25px 0px !important;}.style-light .btn-default.btn-outline, .style-dark .style-light.style-override .btn-default.btn-outline, .style-dark .style-light .btn-default.btn-outline {color:#fff !important;background-color:#102043 !important;line-height:2;border-color:#102043 !important;}.style-light .btn-default.btn-outline:not(.icon-animated):not(.icon-automatic-video):hover {color:#fff !important;background-color:#b0001c !important;line-height:2;border-color:#b0001c !important;}#menu-item-1040-fr {}.download-box .btn.btn-link {background:#102043;color:#fff;}.download-box .btn.btn-link:hover {background:#b0001c;color:#fff !important;}.download-box img {box-shadow:0px 20px 60px -30px rgba(0, 0, 0, 0.45);}.source .btn-container.btn-inline {padding-left:0px;}.source-grid .t-entry-visual {background:#fff;margin:20px;}.source-grid .t-entry-readmore {padding-top:10px;padding-bottom:20px;}.source-grid .tmb .t-entry-visual .t-background-cover {background-size:contain;padding-top:20px;}.purple {border:2px solid #6E44FF !important;border-radius:10px;text-align:center!important;}.purple h2, .purple .heading-text, .purple .uncode_text_column,.purple .btn-container{ text-align:center!important;}.purple .uncode_text_column a,.purple .uncode_text_column a span{}.style-color-rbgr-bg {background:#6E44FF;}.style-light .tile-link .heading-text a{color:#102043;}.style-light .tile-link .heading-text a:hover,.style-light .tile-link .heading-text a:focus{color:#c90035;}
+/*# sourceURL=uncode-custom-style-inline-css */
+</style>
+<link rel='stylesheet' id='uncode-custom-hd-style-css' href='https://www.opia.com/wp-content/themes/uncode/custom.css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://www.opia.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='eael-general-css' href='https://www.opia.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.8.9' media='all' />
+<script type='text/javascript'>
+		var elementskit = {
+			resturl: 'https://www.opia.com/wp-json/elementskit/v1/',
+		}
+
+		</script><script id="jquery-core-js" src="https://www.opia.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.opia.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery.prettyphoto-js" src="https://www.opia.com/wp-content/plugins/wp-video-lightbox/js/jquery.prettyPhoto.js?ver=3.1.6"></script>
+<script id="video-lightbox-js-extra">
+var vlpp_vars = {"prettyPhoto_rel":"wp-video-lightbox","animation_speed":"fast","slideshow":"5000","autoplay_slideshow":"false","opacity":"0.80","show_title":"true","allow_resize":"true","allow_expand":"true","default_width":"640","default_height":"480","counter_separator_label":"/","theme":"pp_default","horizontal_padding":"20","hideflash":"false","wmode":"opaque","autoplay":"false","modal":"false","deeplinking":"false","overlay_gallery":"true","overlay_gallery_max":"30","keyboard_shortcuts":"true","ie6_fallback":"true"};
+//# sourceURL=video-lightbox-js-extra
+</script>
+<script id="video-lightbox-js" src="https://www.opia.com/wp-content/plugins/wp-video-lightbox/js/video-lightbox.js?ver=3.1.6"></script>
+<script id="uncode-init-js-extra">
+var SiteParameters = {"days":"days","hours":"hours","minutes":"minutes","seconds":"seconds","constant_scroll":"on","scroll_speed":"2","parallax_factor":"0.25","loading":"Loading\u2026","slide_name":"slide","slide_footer":"footer","ajax_url":"https://www.opia.com/wp-admin/admin-ajax.php","nonce_adaptive_images":"fd87b74652","enable_debug":"","block_mobile_videos":"","is_frontend_editor":"","mobile_parallax_allowed":"","wireframes_plugin_active":"1"};
+//# sourceURL=uncode-init-js-extra
+</script>
+<script id="uncode-init-js" src="https://www.opia.com/wp-content/themes/uncode/library/js/min/init.min.js"></script>
+<script id="uncode-custom-hd-init-js" src="https://www.opia.com/wp-content/themes/uncode/custom.js"></script>
+<link rel="https://api.w.org/" href="https://www.opia.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.opia.com/wp-json/wp/v2/pages/24" />
+<link rel='shortlink' href='https://www.opia.com/' />
+			<!-- DO NOT COPY THIS SNIPPET! Start of Page Analytics Tracking for HubSpot WordPress plugin v11.3.82-->
+			<script class="hsq-set-content-id" data-content-id="standard-page">
+				var _hsq = _hsq || [];
+				_hsq.push(["setContentType", "standard-page"]);
+			</script>
+			<!-- DO NOT COPY THIS SNIPPET! End of Page Analytics Tracking for HubSpot WordPress plugin -->
+			<script type='text/javascript' src='//use.typekit.com/xrc3wim.js'></script>
+<script type='text/javascript'>try{Typekit.load();}catch(e){}</script>
+<script>
+            WP_VIDEO_LIGHTBOX_VERSION="1.9.12";
+            WP_VID_LIGHTBOX_URL="https://www.opia.com/wp-content/plugins/wp-video-lightbox";
+                        function wpvl_paramReplace(name, string, value) {
+                // Find the param with regex
+                // Grab the first character in the returned string (should be ? or &)
+                // Replace our href string with our new value, passing on the name and delimeter
+
+                var re = new RegExp("[\?&]" + name + "=([^&#]*)");
+                var matches = re.exec(string);
+                var newString;
+
+                if (matches === null) {
+                    // if there are no params, append the parameter
+                    newString = string + '?' + name + '=' + value;
+                } else {
+                    var delimeter = matches[0].charAt(0);
+                    newString = string.replace(re, delimeter + name + "=" + value);
+                }
+                return newString;
+            }
+            </script><meta name="generator" content="Elementor 4.4.1; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<script>document.addEventListener('DOMContentLoaded', function() {
+    // 1. Inject CSS pseudo-element offset fix strictly for H2 headings
+    var style = document.createElement('style');
+    style.innerHTML = `
+        .post-content h2::before {
+            content: "";
+            display: block;
+            height: 50px !important;       /* Height of your sticky header bar */
+            margin-top: -50px !important;  /* Counteracts height so page spacing stays identical */
+            visibility: hidden;
+            pointer-events: none;
+        }
+    `;
+    document.head.appendChild(style);
+
+    // 2. Translate the TOC title based on the page language (html lang attribute)
+    var tocLabels = {
+        fr: 'Table des matières',
+        de: 'Inhaltsverzeichnis',
+        it: 'Indice'
+    };
+    var pageLang = (document.documentElement.lang || '').slice(0, 2).toLowerCase();
+    var tocTitle = document.querySelector('.toc h3');
+    if (tocTitle && tocLabels[pageLang]) {
+        tocTitle.textContent = tocLabels[pageLang];
+    }
+
+    // 3. Select TOC links and ONLY H2 headings in content
+    var tocLinks = document.querySelectorAll('.toc-find, .toc a');
+    var headings = Array.from(document.querySelectorAll('.post-content h2'))
+        .filter(function(heading) {
+            return !heading.closest('.toc');
+        });
+
+    // 4. Clean link text and assign matching IDs to H2 headings
+    function cleanAndMatch() {
+        tocLinks.forEach(function(link, index) {
+            // Decode HTML entities
+            var txt = document.createElement('textarea');
+            txt.innerHTML = link.innerHTML;
+            var decoded = txt.value;
+
+            // Second pass decode in case of double-encoding (&amp;lt;)
+            txt.innerHTML = decoded;
+            decoded = txt.value;
+
+            // Strip out <tag> or &lt;tag&gt; patterns
+            var cleanText = decoded
+                .replace(/&lt;[^&]*&gt;/gi, '')
+                .replace(/<[^>]*>/g, '')
+                .trim();
+
+            if (cleanText && link.textContent !== cleanText) {
+                link.textContent = cleanText;
+            }
+
+            // Assign matching IDs to H2 headings
+            var href = link.getAttribute('href');
+            if (href && href.startsWith('#') && href.length > 1) {
+                var targetId = href.substring(1);
+                if (headings[index]) {
+                    headings[index].id = targetId;
+                }
+            }
+        });
+    }
+
+    // Run immediately on DOM load
+    cleanAndMatch();
+
+    // Re-run on window load and delays to catch late theme JS overwrites
+    window.addEventListener('load', cleanAndMatch);
+    setTimeout(cleanAndMatch, 500);
+    setTimeout(cleanAndMatch, 1500);
+});</script><link rel="icon" href="https://www.opia.com/wp-content/uploads/2020/09/cropped-opia-fav-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.opia.com/wp-content/uploads/2020/09/cropped-opia-fav-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.opia.com/wp-content/uploads/2020/09/cropped-opia-fav-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.opia.com/wp-content/uploads/2020/09/cropped-opia-fav-270x270.png" />
+<style id="wp-custom-css">
+.vc_row.de-blue.row-container {
+    background: #07004D;
+}
+.vc_row.de-purple.row-container {
+    background: #6E44FF;
+}
+.vc_row.de-grey.row-container {
+    background: #D9D9D9;
+}
+.header-display {
+display: none !important;}
+.de-blue .col-lg-2.half-internal-gutter {
+    width: 20%;
+}
+
+/* Apply 100% width ONLY in the footer on screens smaller than 960px */
+@media (max-width: 959px) {
+  footer .de-blue .col-lg-2.half-internal-gutter,
+  .site-footer .de-blue .col-lg-2.half-internal-gutter {
+    width: 100% !important;
+  }
+}
+#menu-item-12510 i.fa.fa-angle-down.fa-dropdown  {
+    display: none !important;
+}
+ 
+#menu-item-12510>ul>li>ul  {
+    display: block !important;
+    position: relative !important;
+    box-shadow: none !important;
+    padding-left: 5px !important;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+        top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+}
+</style>
+<noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>
+</head>
+<body data-rsssl=1 data-attr="body-tag-attr" class="home wp-singular page-template-default page page-id-24 wp-theme-uncode group-blog hormenu-position-left hmenu hmenu-position-right header-full-width main-center-align textual-accent-color mobile-parallax-not-allowed ilb-no-bounce unreg wpb-js-composer js-comp-ver-6.9.0 vc_responsive elementor-default elementor-kit-7367" data-border="0">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KP9VTHX5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+		<div class="body-borders" data-border="0"><div class="top-border body-border-shadow"></div><div class="right-border body-border-shadow"></div><div class="bottom-border body-border-shadow"></div><div class="left-border body-border-shadow"></div><div class="top-border style-light-bg"></div><div class="right-border style-light-bg"></div><div class="bottom-border style-light-bg"></div><div class="left-border style-light-bg"></div></div>	
+	<div class="box-wrapper"><div id="pll_switcher"></div>
+		<div class="box-container">
+		<script type="text/javascript">UNCODE.initBox();</script>
+		<div class="menu-wrapper menu-sticky">
+													
+													<header id="masthead" class="navbar menu-primary menu-light submenu-light style-light-original menu-with-logo"><h2 class="header-display">Navigation</h2>
+														<div class="menu-container style-color-xsdn-bg menu-borders">
+															<div class="row-menu limit-width">
+																<div class="row-menu-inner">
+																	<div id="logo-container-mobile" class="col-lg-0 logo-container middle">
+																		<div id="main-logo" class="navbar-header style-light">
+																			<a href="https://www.opia.com/" class="navbar-brand" data-minheight="20"><div class="logo-image main-logo  logo-light" data-maxheight="30" style="height: 30px;"><img fetchpriority="high" src="https://www.opia.com/wp-content/uploads/2020/07/OPIA-logo-red.png" alt="logo" width="1241" height="397" class="img-responsive" /></div><div class="logo-image main-logo  logo-dark" data-maxheight="30" style="height: 30px;display:none;"><img src="https://www.opia.com/wp-content/uploads/2020/07/OPIA-logo-white.png" alt="logo" width="1241" height="397" class="img-responsive" /></div></a>
+																		</div>
+																		<div class="mmb-container"><div class="mobile-menu-button 1 mobile-menu-button-light lines-button x2"><span class="lines"></span></div></div>
+																	</div>
+																	<div class="col-lg-12 main-menu-container middle">
+																		<div class="menu-horizontal menu-dd-shadow-xs">
+																			<div class="menu-horizontal-inner">
+																				<div class="nav navbar-nav navbar-main navbar-nav-last"><ul id="menu-main-menu-uk" class="menu-primary-inner menu-smart sm"><li class="mega-menu menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"><a href="#">Sales Promotion<i class="fa fa-angle-down fa-dropdown"></i></a>
+<ul role="menu" class="mega-menu-inner in-mega mega-menu-three">
+	<li id="menu-item-9972" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9972 dropdown"><a title="Menu Item" href="#" data-type="title">Menu Item<i class="fa fa-angle-down fa-dropdown"></i></a>
+	<ul role="menu" class="drop-menu">
+		<li id="menu-item-9962" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9962 dropdown"><a title="Build Trust" href="#" data-type="title">Build Trust<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-162" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-162"><a title="Buy &#038; Try Promotions" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/buy-try-promotions/">Buy &#038; Try Promotions<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+		<li id="menu-item-9958" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9958 dropdown"><a title="Drive Sales" href="#" data-type="title">Drive Sales<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-160" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-160"><a title="Cashback Promotions" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/cashback-promotions/">Cashback Promotions<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-161" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-161"><a title="Trade-in Promotions" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/trade-in-promotions/">Trade-in Promotions<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-8956" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8956"><a title="Trade-In-Program" href="https://www.opia.com/trade-in-program/">Trade-In-Program<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-163"><a title="Referral &#038; Rewards Programs" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/referral-rewards-programs/">Referral &#038; Rewards Programs<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-164" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-164"><a title="Gift with Purchase" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/gift-with-purchase/">Gift with Purchase<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+	</ul>
+</li>
+	<li id="menu-item-9973" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9973 dropdown"><a title="Menu Item" href="#" data-type="title">Menu Item<i class="fa fa-angle-down fa-dropdown"></i></a>
+	<ul role="menu" class="drop-menu">
+		<li id="menu-item-9959" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9959 dropdown"><a title="Boost Brand Awareness" href="#" data-type="title">Boost Brand Awareness<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-6400" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6400"><a title="Reward Sourcing" href="https://www.opia.com/reward-sourcing/">Reward Sourcing<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+		<li id="menu-item-9960" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9960 dropdown"><a title="Increase Customer Loyaly" href="#" data-type="title">Increase Customer Loyaly<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-2226" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2226"><a title="Instant Win" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/instant-wins/">Instant Win<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+		<li id="menu-item-9961" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9961 dropdown"><a title="Sales Promotion Management" href="#" data-type="title">Sales Promotion Management<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-3742" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3742"><a title="Opia Cloud" href="https://www.opia.com/opia-cloud-sales-promotions-software/">Opia Cloud<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-155" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-155"><a title="End-to-end Sales Promotion Management" href="https://www.opia.com/sales-promotions/sales-promotion-explained/end-to-end-sales-promotion-management/">End-to-end Sales Promotion Management<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+	</ul>
+</li>
+	<li id="menu-item-9975" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9975 dropdown"><a title="Menu Item" href="#" data-type="title">Menu Item<i class="fa fa-angle-down fa-dropdown"></i></a>
+	<ul role="menu" class="drop-menu">
+		<li id="menu-item-154" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-154 dropdown"><a title="Learn About Sales Promotions" href="https://www.opia.com/sales-promotions/sales-promotion-explained/" data-type="title">Learn About Sales Promotions<i class="fa fa-angle-down fa-dropdown"></i></a>
+		<ul role="menu" class="drop-menu">
+			<li id="menu-item-12509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12509"><a title="Sales Promotion Services" href="https://www.opia.com/sales-promotion-services/">Sales Promotion Services<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-10021" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10021"><a title="Sales Promotion Guide" href="https://www.opia.com/insights/sales-promotion/">Sales Promotion Guide<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-9955" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9955"><a title="Sales Promotion Planning" href="https://www.opia.com/insights/sales-promotion-plan-step-by-step-guide/">Sales Promotion Planning<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-9956" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9956"><a title="Cashback Promotions Guide" href="https://www.opia.com/insights/cashback-promotions-what-are-they-and-how-do-they-work/">Cashback Promotions Guide<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-9957" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9957"><a title="Gift with Purchase (GWP) Guide" href="https://www.opia.com/insights/gift-with-purchase-promotions-what-are-they-and-how-do-they-work/">Gift with Purchase (GWP) Guide<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+			<li id="menu-item-11297" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11297"><a title="The Science of Sales Promotion" href="https://www.opia.com/science/">The Science of Sales Promotion<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+		</ul>
+</li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-11698" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-11698 dropdown menu-item-link"><a title="BPO and Public Sector" href="#" data-toggle="dropdown" class="dropdown-toggle" data-type="title">BPO and Public Sector<i class="fa fa-angle-down fa-dropdown"></i></a>
+<ul role="menu" class="drop-menu">
+	<li id="menu-item-11692" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11692"><a title="BPO Services" href="https://www.opia.com/bpo-and-public-sector/bpo-services/">BPO Services<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-11026" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11026"><a title="Public Sector Services" href="https://www.opia.com/bpo-and-public-sector/public-sector-services/">Public Sector Services<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+</ul>
+</li>
+<li id="menu-item-169" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-169 menu-item-link"><a title="Client Stories" href="https://www.opia.com/clients/">Client Stories<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+<li id="menu-item-171" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-171 dropdown menu-item-link"><a title="About Us" href="https://www.opia.com/about-us/" data-toggle="dropdown" class="dropdown-toggle" data-type="title">About Us<i class="fa fa-angle-down fa-dropdown"></i></a>
+<ul role="menu" class="drop-menu">
+	<li id="menu-item-170" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-170"><a title="Insights" href="https://www.opia.com/insights/">Insights<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-173" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-173"><a title="Careers" href="https://www.opia.com/about-us/careers/">Careers<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+</ul>
+</li>
+<li id="menu-item-175" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-175 menu-item-link"><a title="Contact Us" href="https://www.opia.com/contact-us/">Contact Us<i class="fa fa-angle-right fa-dropdown"></i></a></li>
+<li id="menu-item-1040" class="polylang-item lang-item lang-item-8 lang-item-en current-lang pll-parent-menu-item pll-aspect-ratio-32 menu-item menu-item-type-custom menu-item-object-custom current_page_item menu-item-home current-menu-parent menu-item-has-children menu-item-1040 dropdown menu-item-link"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%20fill=&#039;%23C8102E&#039;%3E%3Cpath%20fill=&#039;%23012169&#039;%20d=&#039;M0%200h900v600H0V0&#039;/%3E%3Cg%20id=&#039;a&#039;%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;M0%200h108l342%20228L792%200h108v72L450%20372%200%2072&#039;/%3E%3Cpath%20d=&#039;M0%2048V0l450%20300h-72m72%200v-48L828%200h72&#039;/%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;M350%200h200v600H350M0%20200h900v200H0&#039;/%3E%3Cpath%20d=&#039;M390%200h120v600H390M0%20240h900v120H0&#039;/%3E%3C/g%3E%3Cuse%20href=&#039;%23a&#039;%20transform=&#039;rotate(180%20450%20300)&#039;/%3E%3C/svg%3E&quot; alt=&quot;English UK&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/" data-toggle="dropdown" class="dropdown-toggle" data-type="title"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%20fill='%23C8102E'%3E%3Cpath%20fill='%23012169'%20d='M0%200h900v600H0V0'/%3E%3Cg%20id='a'%3E%3Cpath%20fill='%23fff'%20d='M0%200h108l342%20228L792%200h108v72L450%20372%200%2072'/%3E%3Cpath%20d='M0%2048V0l450%20300h-72m72%200v-48L828%200h72'/%3E%3Cpath%20fill='%23fff'%20d='M350%200h200v600H350M0%20200h900v200H0'/%3E%3Cpath%20d='M390%200h120v600H390M0%20240h900v120H0'/%3E%3C/g%3E%3Cuse%20href='%23a'%20transform='rotate(180%20450%20300)'/%3E%3C/svg%3E" alt="English UK" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-down fa-dropdown"></i></a>
+<ul role="menu" class="drop-menu">
+	<li id="menu-item-1040-en" class="polylang-item lang-item lang-item-8 lang-item-en current-lang lang-item-first menu-item menu-item-type-custom menu-item-object-custom current_page_item menu-item-home menu-item-1040-en"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%20fill=&#039;%23C8102E&#039;%3E%3Cpath%20fill=&#039;%23012169&#039;%20d=&#039;M0%200h900v600H0V0&#039;/%3E%3Cg%20id=&#039;a&#039;%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;M0%200h108l342%20228L792%200h108v72L450%20372%200%2072&#039;/%3E%3Cpath%20d=&#039;M0%2048V0l450%20300h-72m72%200v-48L828%200h72&#039;/%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;M350%200h200v600H350M0%20200h900v200H0&#039;/%3E%3Cpath%20d=&#039;M390%200h120v600H390M0%20240h900v120H0&#039;/%3E%3C/g%3E%3Cuse%20href=&#039;%23a&#039;%20transform=&#039;rotate(180%20450%20300)&#039;/%3E%3C/svg%3E&quot; alt=&quot;English UK&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/" lang="en-GB" hreflang="en-GB"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%20fill='%23C8102E'%3E%3Cpath%20fill='%23012169'%20d='M0%200h900v600H0V0'/%3E%3Cg%20id='a'%3E%3Cpath%20fill='%23fff'%20d='M0%200h108l342%20228L792%200h108v72L450%20372%200%2072'/%3E%3Cpath%20d='M0%2048V0l450%20300h-72m72%200v-48L828%200h72'/%3E%3Cpath%20fill='%23fff'%20d='M350%200h200v600H350M0%20200h900v200H0'/%3E%3Cpath%20d='M390%200h120v600H390M0%20240h900v120H0'/%3E%3C/g%3E%3Cuse%20href='%23a'%20transform='rotate(180%20450%20300)'/%3E%3C/svg%3E" alt="English UK" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-1040-fr" class="polylang-item lang-item lang-item-102 lang-item-fr menu-item menu-item-type-custom menu-item-object-custom menu-item-1040-fr"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%3E%3Cpath%20fill=&#039;%23CE1126&#039;%20d=&#039;m0,0h900v600H0&#039;/%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;m0,0h600v600H0&#039;/%3E%3Cpath%20fill=&#039;%23002654&#039;%20d=&#039;m0,0h300v600H0&#039;/%3E%3C/svg%3E&quot; alt=&quot;Français&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/fr/" lang="fr-FR" hreflang="fr-FR"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img loading="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3Cpath%20fill='%23CE1126'%20d='m0,0h900v600H0'/%3E%3Cpath%20fill='%23fff'%20d='m0,0h600v600H0'/%3E%3Cpath%20fill='%23002654'%20d='m0,0h300v600H0'/%3E%3C/svg%3E" alt="Français" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-1040-it" class="polylang-item lang-item lang-item-505 lang-item-it menu-item menu-item-type-custom menu-item-object-custom menu-item-1040-it"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%3E%3Cpath%20fill=&#039;%23ce2b37&#039;%20d=&#039;m0,0h900v600H0&#039;/%3E%3Cpath%20fill=&#039;%23fff&#039;%20d=&#039;m0,0h600v600H0&#039;/%3E%3Cpath%20fill=&#039;%23009246&#039;%20d=&#039;m0,0h300v600H0&#039;/%3E%3C/svg%3E&quot; alt=&quot;Italiano&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/it/" lang="it-IT" hreflang="it-IT"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img loading="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3Cpath%20fill='%23ce2b37'%20d='m0,0h900v600H0'/%3E%3Cpath%20fill='%23fff'%20d='m0,0h600v600H0'/%3E%3Cpath%20fill='%23009246'%20d='m0,0h300v600H0'/%3E%3C/svg%3E" alt="Italiano" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-1040-en-us" class="polylang-item lang-item lang-item-11 lang-item-en-us menu-item menu-item-type-custom menu-item-object-custom menu-item-1040-en-us"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%3E%3Cpath%20fill=&#039;%23b31942&#039;%20d=&#039;M0%200h900v600H0&#039;/%3E%3Cpath%20stroke=&#039;%23fff&#039;%20stroke-width=&#039;46&#039;%20d=&#039;M0%2069h900m0%2093H0m0%2092h900m0%2092H0m0%2092h900m0%2093H0&#039;/%3E%3Cpath%20fill=&#039;%230a3161&#039;%20d=&#039;M0%200h406v323H0&#039;/%3E%3Cg%20id=&#039;e&#039;%3E%3Cg%20id=&#039;d&#039;%3E%3Cg%20id=&#039;f&#039;%3E%3Cg%20id=&#039;c&#039;%3E%3Cg%20id=&#039;b&#039;%3E%3Cpath%20id=&#039;a&#039;%20fill=&#039;%23fff&#039;%20d=&#039;m18%2048%2011-33%2010%2033-29-21h36&#039;/%3E%3Cuse%20y=&#039;65&#039;%20href=&#039;%23a&#039;/%3E%3C/g%3E%3Cuse%20y=&#039;129&#039;%20href=&#039;%23b&#039;/%3E%3C/g%3E%3Cuse%20y=&#039;258&#039;%20href=&#039;%23a&#039;/%3E%3C/g%3E%3Cuse%20x=&#039;34&#039;%20y=&#039;32&#039;%20href=&#039;%23c&#039;/%3E%3C/g%3E%3Cuse%20x=&#039;68&#039;%20href=&#039;%23d&#039;/%3E%3C/g%3E%3Cuse%20x=&#039;136&#039;%20href=&#039;%23e&#039;/%3E%3Cuse%20x=&#039;273&#039;%20href=&#039;%23d&#039;/%3E%3Cuse%20x=&#039;342&#039;%20href=&#039;%23f&#039;/%3E%3C/svg%3E&quot; alt=&quot;English US&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/en-us/" lang="en-US" hreflang="en-US"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img loading="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3Cpath%20fill='%23b31942'%20d='M0%200h900v600H0'/%3E%3Cpath%20stroke='%23fff'%20stroke-width='46'%20d='M0%2069h900m0%2093H0m0%2092h900m0%2092H0m0%2092h900m0%2093H0'/%3E%3Cpath%20fill='%230a3161'%20d='M0%200h406v323H0'/%3E%3Cg%20id='e'%3E%3Cg%20id='d'%3E%3Cg%20id='f'%3E%3Cg%20id='c'%3E%3Cg%20id='b'%3E%3Cpath%20id='a'%20fill='%23fff'%20d='m18%2048%2011-33%2010%2033-29-21h36'/%3E%3Cuse%20y='65'%20href='%23a'/%3E%3C/g%3E%3Cuse%20y='129'%20href='%23b'/%3E%3C/g%3E%3Cuse%20y='258'%20href='%23a'/%3E%3C/g%3E%3Cuse%20x='34'%20y='32'%20href='%23c'/%3E%3C/g%3E%3Cuse%20x='68'%20href='%23d'/%3E%3C/g%3E%3Cuse%20x='136'%20href='%23e'/%3E%3Cuse%20x='273'%20href='%23d'/%3E%3Cuse%20x='342'%20href='%23f'/%3E%3C/svg%3E" alt="English US" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-right fa-dropdown"></i></a></li>
+	<li id="menu-item-1040-de" class="polylang-item lang-item lang-item-98 lang-item-de menu-item menu-item-type-custom menu-item-object-custom menu-item-1040-de"><a title="&lt;span class=&quot;pll-switcher-flag&quot; style=&quot;display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2&quot;&gt;&lt;img src=&quot;data:image/svg+xml,%3Csvg%20xmlns=&#039;http://www.w3.org/2000/svg&#039;%20viewBox=&#039;0%200%20900%20600&#039;%3E%3Cpath%20fill=&#039;%23FFCE00&#039;%20d=&#039;m0,0h900v600H0&#039;/%3E%3Cpath%20fill=&#039;%23D00&#039;%20d=&#039;m0,0h900v400H0&#039;/%3E%3Cpath%20d=&#039;m0,0h900v200H0&#039;/%3E%3C/svg%3E&quot; alt=&quot;Deutsch&quot; width=&quot;18&quot; height=&quot;12&quot; style=&quot;display:block;object-fit:cover;object-position:center;width:100%;height:100%&quot; /&gt;&lt;/span&gt;" href="https://www.opia.com/de/" lang="de-DE" hreflang="de-DE"><span class="pll-switcher-flag" style="display:inline-block;flex-shrink:0;width:var(--pll-flag-width,18px);overflow:hidden;border-radius:calc(var(--pll-flag-border-radius,0)*.5*1%);aspect-ratio:3/2"><img loading="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3Cpath%20fill='%23FFCE00'%20d='m0,0h900v600H0'/%3E%3Cpath%20fill='%23D00'%20d='m0,0h900v400H0'/%3E%3Cpath%20d='m0,0h900v200H0'/%3E%3C/svg%3E" alt="Deutsch" width="18" height="12" style="display:block;object-fit:cover;object-position:center;width:100%;height:100%" /></span><i class="fa fa-angle-right fa-dropdown"></i></a></li>
+</ul>
+</li>
+</ul></div><div class="desktop-hidden">
+														 							</div></div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</header>
+												</div>			<script type="text/javascript">UNCODE.fixMenuHeight();</script>
+			<div class="main-wrapper">
+				<div id="content" class="main-container">
+					<div class="page-wrapper">
+						<div class="sections-container">
+<div id="page-header"><div class="header-wrapper header-uncode-block">
+									<div data-parent="true" class="vc_row row-container"><div class="row no-top-padding no-bottom-padding no-h-padding row-slider row-parent row-header"><div class="owl-carousel-wrapper"><div class=" home-banner uncode-slider owl-carousel-container owl-dots-inside owl-dots-align-center"><div id="uslider_256849687" class="owl-carousel owl-element owl-dots-inside owl-height-forced" data-loop="false" data-autoheight="false" data-nav="true" data-dotsmobile="true" data-dots="true" data-navspeed="700" data-autoplay="true" data-timeout="5000" data-lg="1" data-md="1" data-sm="1" data-limit-width="false"><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2023/03/opia-20-website-carousel-banner-1440x375px.png);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 no-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">20 YEARS OF DELIVERING</span></strong></h2>
+</div><div class="clear"></div></div><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h1 class="font-freight fontsize-123170 font-obs" data-style="italic" data-weight="400" data-font="freight-display-pro,serif"><i><span class="heading-text-inner"><span class="split-word word1"><span class="split-word-flow"><span class="split-word-inner"><span class="split-char char92">E</span><span class="split-char char93">x</span><span class="split-char char94">c</span><span class="split-char char95">e</span><span class="split-char char96">p</span><span class="split-char char97">t</span><span class="split-char char98">i</span><span class="split-char char99">o</span><span class="split-char char100">n</span><span class="split-char char101">a</span><span class="split-char char102">l</span></span></span></span><span class="split-word word2"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char259">S</span><span class="split-char char260">a</span><span class="split-char char261">l</span><span class="split-char char262">e</span><span class="split-char char263">s</span></span></span></span><span class="split-word word3"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char420">P</span><span class="split-char char421">r</span><span class="split-char char422">o</span><span class="split-char char423">m</span><span class="split-char char424">o</span><span class="split-char char425">t</span><span class="split-char char426">i</span><span class="split-char char427">o</span><span class="split-char char428">n</span><span class="split-char char429">s</span></span></span></span></span></i></h1></div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/clients/" class="custom-link btn border-width-0 btn-color-red btn-icon-left" title="Client Stories" target="_blank">Learn more</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2025/11/11169-opia-fraud-cs-website-carousel-1440x375px-1.webp);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">Fraud Prevention </span></strong></h2>
+</div><div class="clear"></div></div><div class="vc_custom_heading_wrap "><div class="heading-text el-text heading-bigtext bottom-t-top animate_when_almost_visible" data-delay="400"><h2 class="font-raceway bigtext" ><span>Opia is a creative sales promotion agency that creates, executes, and oversees innovative promotional campaigns for our clients, delivering maximum impact with minimal risk.</span></h2></div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/wp-content/uploads/2025/11/Opia-fraud-prevention-CS.pdf" class="custom-link btn border-width-0 btn-color-red btn-icon-left" target="_blank">Learn more</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2023/03/resource-1-carousel-banner-1.jpg);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">Unlock your FREE Sales Promotion Planning Guide</span></strong></h2>
+</div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/sales-promotion-planning-guide/" class="custom-link btn border-width-0 btn-color-red btn-icon-left" title="Sales Promotion Planning Guide">Download it here</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2025/09/1440x375-website-carousel-1.webp);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">Try Tech with a ‘Human Touch’ to Transform your CX</span></strong></h2>
+</div><div class="clear"></div></div><div class="vc_custom_heading_wrap "><div class="heading-text el-text heading-bigtext bottom-t-top animate_when_almost_visible" data-delay="400"><h2 class="font-raceway bigtext" ><span>Revolutionise your Customer Experience by boosting satisfaction and loyalty – saving up to 40% on traditional customer and back-office operations.</span></h2></div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/insights/discover-how-tech-with-a-human-touch-can-transform-your-customer-experience/" class="custom-link btn border-width-0 btn-color-red btn-icon-left">FIND OUT MORE</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2023/03/11165-bpo-opia-public-sector-website-carousel-image-1440x375px.webp);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">Drive Taxpayer Value - Bring Fraud Prevention &amp; AI to Public Disbursement Schemes</span></strong></h2>
+</div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/bpo-and-public-sector/public-sector-services/" class="custom-link btn border-width-0 btn-color-red btn-icon-left" title="Public Sector Services">FIND OUT MORE</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2025/08/11393-digital-wallet-website-carousel-image.webp);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												<div class="block-bg-overlay style-color-jevc-bg" style="opacity: 0.5;"></div>
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">Your Digital Wallet Just Got Better</span></strong></h2>
+</div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/insights/the-future-of-digital-wallet-is-here-a-complete-guide/" class="custom-link btn border-width-0 btn-color-red btn-icon-left">FIND OUT MORE</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row-background background-element">
+											<div class="background-wrapper">
+												<div class="background-inner" style="background-image: url(https://www.opia.com/wp-content/uploads/2023/03/dna-bg.webp);background-repeat: no-repeat;background-position: center center;background-attachment: scroll;background-size: cover;"></div>
+												
+											</div>
+										</div><div class="row single-top-padding single-bottom-padding single-h-padding row-child limit-width"><div class="wpb_row row-inner"><div class="wpb_column pos-middle pos-center align_left column_child col-lg-8 single-internal-gutter"><div class="uncol style-dark" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2><strong><span class="font-raceway">The Science of Sales Promotion</span></strong></h2>
+</div><div class="clear"></div></div><div class="vc_custom_heading_wrap "><div class="heading-text el-text heading-bigtext bottom-t-top animate_when_almost_visible" data-delay="400"><h2 class="font-raceway bigtext" ><span>Quota-beating strategies for selling electronics and white goods. Fill in the form to download your copy of our new report.</span></h2></div><div class="clear"></div></div><span class="btn-container animate_when_almost_visible bottom-t-top" ><a href="https://www.opia.com/science/" class="custom-link btn border-width-0 btn-color-red btn-icon-left" title="Science – UK">FIND OUT MORE</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_child col-lg-4 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div></div></div></div></div><div class="uncode_slider-dot_classes single-h-padding owl-dots-classes"></div></div></div><script id="script-111294" data-row="script-111294" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-111294"));</script></div></div></div></div><script type="text/javascript">UNCODE.initHeader();</script><article id="post-24" class="page-body style-light-bg post-24 page type-page status-publish hentry page_category-uk">
+						<div class="post-wrapper">
+							<div class="post-body"><div class="post-content un-no-sidebar-layout"><div data-parent="true" class="vc_row row-container"><div class="row unequal col-no-gutter single-top-padding single-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable" style="min-height: 340px;"><div class="uncell single-block-padding style-color-xsdn-bg"><div class="uncont"><div class="uncode_text_column text-lead bottom-t-top animate_when_almost_visible" data-delay="300"><p>Providing a smart alternative to costly price discounts, our innovative <strong>sales promotions</strong> deliver greater volume at a lower cost, while our lifecycle solutions harness the potential from your customer relationships to generate lifetime value.</p>
+<p>With twenty years&#8217; experience in delivering sales promotions, we partner with world-leading brands to design creative sales promotion solutions that drive sales, increase brand loyalty and grow their market share.</p>
+</div><div class="empty-space empty-half" ><span class="empty-space-inner"></span></div>
+<span class="btn-container btn-inline animate_when_almost_visible zoom-in" data-delay="400"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Our Solutions">Our Solutions</a></span><span class="btn-container btn-inline animate_when_almost_visible zoom-in" data-delay="400"><a href="https://www.opia.com/contact-us/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Get in touch">Get in touch</a></span></div></div></div></div></div><script id="script-182282" data-row="script-182282" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-182282"));</script></div></div></div><div data-parent="true" class="vc_row row-container"><div class="row unequal col-no-gutter no-top-padding double-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_left column_parent col-lg-6 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-left"><div class="single-wrapper" style="max-width: 100%;"><a class="single-media-link" href="https://www.opia.com/wp-content/uploads/2023/11/Essential-Guide-to-Cashback-Promotions.pdf"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2025/10/opia-cashback-website-800x800px.webp" width="800" height="800" alt=""></div>
+				</div>
+			</div></div>
+					</div></a></div></div></div></div></div></div></div><div class="wpb_column pos-middle pos-center align_left column_parent col-lg-6 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable" style="min-height: 340px;"><div class="uncell single-block-padding style-color-xsdn-bg"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h1 class="h2 font-obs" data-style="normal" data-weight="400" data-font="freight-display-pro,serif"><span class="heading-text-inner"><span class="font-raceway"><span class="split-word word1"><span class="split-word-flow"><span class="split-word-inner"><span class="split-char char119">A</span><span class="split-char char120">l</span><span class="split-char char121">l</span></span></span></span><span class="split-word word2"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char278">y</span><span class="split-char char279">o</span><span class="split-char char280">u</span></span></span></span><span class="split-word word3"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char437">n</span><span class="split-char char438">e</span><span class="split-char char439">e</span><span class="split-char char440">d</span></span></span></span><span class="split-word word4"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char597">t</span><span class="split-char char598">o</span></span></span></span><span class="split-word word5"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char755">k</span><span class="split-char char756">n</span><span class="split-char char757">o</span><span class="split-char char758">w</span><span class="split-char char759">,</span></span></span></span><span class="split-word word6"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char916">C</span><span class="split-char char917">a</span><span class="split-char char918">s</span><span class="split-char char919">h</span><span class="split-char char920">b</span><span class="split-char char921">a</span><span class="split-char char922">c</span><span class="split-char char923">k</span></span></span></span><span class="split-word word7"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char1080">g</span><span class="split-char char1081">u</span><span class="split-char char1082">i</span><span class="split-char char1083">d</span><span class="split-char char1084">e</span></span></span></span></span><span class="heading-text-inner"></span></span></h1></div><div class="clear"></div></div><div class="uncode_text_column text-lead bottom-t-top animate_when_almost_visible" data-delay="300"><p style="font-weight: 400;">As cautious consumers create drops in sales, your brand needs to work harder to drive conversions.</p>
+<p style="font-weight: 400;">Using our significant experience delivering these promotions, we&#8217;ve created an all-you-need-to-know Cashback guide.</p>
+<ul>
+<li style="font-weight: 400;">How Cashback works</li>
+<li style="font-weight: 400;">What planning is required</li>
+<li style="font-weight: 400;">How to create compelling offers</li>
+<li style="font-weight: 400;">How to choose the right promotional channels</li>
+<li style="font-weight: 400;">How to measure success</li>
+<li style="font-weight: 400;">And much more!</li>
+</ul>
+</div><span class="btn-container btn-inline animate_when_almost_visible zoom-in" data-delay="400"><a href="https://www.opia.com/wp-content/uploads/2023/11/Essential-Guide-to-Cashback-Promotions.pdf" class="custom-link btn border-width-0 btn-accent btn-top-margin btn-icon-left">Download Now</a></span></div></div></div></div></div><script id="script-117174" data-row="script-117174" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-117174"));</script></div></div></div><div data-parent="true" class="vc_row style-color-blue-bg row-container"><div class="row unequal col-no-gutter double-top-padding double-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter z_index_10"><div class="uncol style-dark"  ><div class="uncoltable" style="min-height: 340px;"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text single-curtain animate_inner_when_almost_visible el-text-split" data-delay="100"><h2 class="h2 font-obs" data-style="normal" data-weight="400" data-font="freight-display-pro,serif"><span class="heading-text-inner"><span class="split-word word1"><span class="split-word-flow"><span class="split-word-inner"><span class="split-char char92">W</span><span class="split-char char93">e</span><span class="split-char char94">’</span><span class="split-char char95">r</span><span class="split-char char96">e</span></span></span></span><span class="split-word word2"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char253">t</span><span class="split-char char254">r</span><span class="split-char char255">u</span><span class="split-char char256">s</span><span class="split-char char257">t</span><span class="split-char char258">e</span><span class="split-char char259">d</span></span></span></span><span class="split-word word3"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char416">i</span><span class="split-char char417">n</span></span></span></span><span class="split-word word4"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char574">p</span><span class="split-char char575">r</span><span class="split-char char576">o</span><span class="split-char char577">v</span><span class="split-char char578">i</span><span class="split-char char579">d</span><span class="split-char char580">i</span><span class="split-char char581">n</span><span class="split-char char582">g</span></span></span></span><span class="split-word word5"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char739">t</span><span class="split-char char740">h</span><span class="split-char char741">e</span></span></span></span><span class="split-word word6"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char898">s</span><span class="split-char char899">m</span><span class="split-char char900">a</span><span class="split-char char901">r</span><span class="split-char char902">t</span></span></span></span><span class="split-word word7"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char1059">a</span><span class="split-char char1060">l</span><span class="split-char char1061">t</span><span class="split-char char1062">e</span><span class="split-char char1063">r</span><span class="split-char char1064">n</span><span class="split-char char1065">a</span><span class="split-char char1066">t</span><span class="split-char char1067">i</span><span class="split-char char1068">v</span><span class="split-char char1069">e</span></span></span></span><span class="split-word word8"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char1226">i</span><span class="split-char char1227">n</span></span></span></span><span class="split-word word9"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char1384">s</span><span class="split-char char1385">a</span><span class="split-char char1386">l</span><span class="split-char char1387">e</span><span class="split-char char1388">s</span></span></span></span><span class="split-word word10"><span class="split-word-flow"><span class="split-word-inner"><span class="split-word-empty">&nbsp;</span><span class="split-char char1546">p</span><span class="split-char char1547">r</span><span class="split-char char1548">o</span><span class="split-char char1549">m</span><span class="split-char char1550">o</span><span class="split-char char1551">t</span><span class="split-char char1552">i</span><span class="split-char char1553">o</span><span class="split-char char1554">n</span><span class="split-char char1555">s</span></span></span></span></span></h2><hr class="separator-break" /></div><div class="clear"></div></div><div class="uncode_text_column bottom-t-top animate_when_almost_visible" data-delay="200"><p>As your sales promotion partner, we use market insights to create high-impact sales campaigns that engage the market, increase sales and upsells, and gain a better share of the wallet.</p>
+<p>Supporting your long-term profitability, we design strategic lifecycle solutions that motivate brand loyalty and peer recommendation and accelerate early refresh and renewals, while still taking care of your margins.</p>
+</div><div class="vc_row counters row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 no-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Claims-white.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="8,000,000">8,000,000</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>We’ve handled over 8 million claims</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="700"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Globe-white.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="40">40</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Across 40+ countries</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="1000"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Languages-White.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="24">24</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>In 24+ languages</p></div></div></div></div></div></div></div></div></div></div><div class="vc_row counters row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 no-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Digital-promotion-sites-white.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="45">45</span><span class="counter-suffix">m+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Our digital promotion sites have been viewed by over 45 million visitors</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="700"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Reward_White-uai-258x258-1.png" width="258" height="258" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter-prefix">£</span><span class="counter" data-val="800">800</span><span class="counter-suffix">m+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Distributed over £800m of rewards via our sales promotions</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="1000"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Clients-white.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="150">150</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>For 150+ clients/ brands</p></div></div></div></div></div></div></div></div></div></div><div class="vc_row counters row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 no-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Sales-Promotion-white.png" width="1667" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="1800">1800</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Delivered over 1800 sales promotions</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="700"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Retail_resellers-white.png" width="1667" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="3500">3500</span><span class="counter-suffix">+</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Via 3500+ retailers and resellers</p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible zoom-in" data-delay="1000"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 200px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/RiskManaged_White-1.png" width="1668" height="1668" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode-wrapper uncode-counter" ><p class="font-raceway h1 font-weight-700"><span class="counter" data-val="38">38</span><span class="counter-suffix">%</span></p><hr class="separator-break separator-accent" /><div class="counter-text"><p>Insured 38% of our campaigns</p></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><script id="script-776817" data-row="script-776817" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-776817"));</script></div></div></div><div data-parent="true" class="vc_row style-color-xsdn-bg row-container"><div class="row unequal col-no-gutter double-top-padding double-bottom-padding double-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h2 class="h2" ><span>Our Clients</span></h2><hr class="separator-break separator-accent" /></div><div class="clear"></div></div><div class="uncode_text_column text-lead" ><p>Our clients are leaders in their field, and trust us to deliver unique and imaginative, global campaigns that showcase their brand while creating a sales uplift, extending their reach and strengthening their customer relationships.</p>
+</div><div class="vc_row row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_left column_child col-lg-12 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div id="gallery-207610" class="isotope-system">
+					<div class="isotope-wrapper half-gutter">
+						<div class="isotope-container isotope-layout style-masonry" data-type="masonry" data-layout="masonry" data-lg="1000" data-md="600" data-sm="480">
+<div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-699  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="0"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/07/samsung.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-2707  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="1"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/09/dell-logo.jpg" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-698  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="2"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/07/microsoft.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-701  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="3"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/07/google.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-12782  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="4"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2026/10/Costco_300x200.png" width="300" height="200" alt="Costco logo" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-697  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="5"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/07/hp.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-2754  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="6"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/09/unieuro-logo.jpg" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-702  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="7"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/07/lg.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-2753  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="8"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/09/asus-logo.jpg" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-2086  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="9"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2020/08/intel.jpg" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div><div class="tmb tmb-iso-w3 tmb-iso-h4 tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-overlay-middle tmb-overlay-text-left tmb-desaturated tmb-image-color-anim tmb-image-anim tmb-id-12781  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside animate_when_almost_visible alpha-anim" data-delay="300"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="#" class="inactive-link pushed" data-lb-index="10"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text single-block-padding"></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2026/10/Lenovo_300x200.png" width="300" height="200" alt="" /></a></div>
+				</div>
+			</div></div>
+					</div>						</div>
+					</div>
+</div>
+</div></div></div></div></div></div></div></div></div></div></div></div></div><script id="script-241558" data-row="script-241558" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-241558"));</script></div></div></div><div data-parent="true" class="vc_row style-color-uydo-bg row-container"><div class="row unequal double-top-padding double-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible bottom-t-top"  data-delay="300"><div class="uncoltable"><div class="uncell single-block-padding style-color-xsdn-bg"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h3 class="h3" ><span>Tactical Sales Promotions as alternatives to costly price drops</span></h3><hr class="separator-break" /></div><div class="clear"></div></div><div class="uncode_text_column" ><p>Our cutting-edge sales promotions use proven redemption mechanics to remove purchase barriers and increase sales, attachment and upsell, without a costly impact on your bottom line.</p>
+</div><span class="btn-container btn-inline" ><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/tactical-sales-promotions/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Find out more">Find out more</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible bottom-t-top"  data-delay="600"><div class="uncoltable"><div class="uncell single-block-padding style-color-xsdn-bg"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h3 class="h3" ><span>Strategic Solutions to drive lifetime value from your customers</span></h3><hr class="separator-break" /></div><div class="clear"></div></div><div class="uncode_text_column" ><p>We use market insights and customer-driven solutions to deliver cost-effective sales promotions that accelerate product refresh, drive referral and reviews, and optimise your customer relationships for long-term brand loyalty.</p>
+</div><span class="btn-container btn-inline" ><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/strategic-sales-promotions/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Find out more">Find out more</a></span></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible bottom-t-top"  data-delay="900"><div class="uncoltable"><div class="uncell single-block-padding style-color-xsdn-bg"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h3 class="h3" ><span>Managing promotional risk</span></h3><hr class="separator-break" /></div><div class="clear"></div></div><div class="uncode_text_column" ><p>As your strategic promotional partners, we support you every step of the sales promotion process, including financial risks from over-redemption. We use our promotional experience and insurance partners to shoulder the risk, so your campaign costs are capped, and your profits locked in.</p>
+</div><span class="btn-container btn-inline" ><a href="https://www.opia.com/sales-promotions/sales-promotion-explained/promotional-risk-management/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Find out more">Find out more</a></span></div></div></div></div></div><script id="script-865902" data-row="script-865902" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-865902"));</script></div></div></div><div data-parent="true" class="vc_row row-container" id="work"><div class="row unequal col-no-gutter double-top-padding single-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable" style="min-height: 340px;"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h2 class="h2" ><span>A bespoke approach to your brand’s requirements</span></h2><hr class="separator-break separator-accent" /></div><div class="clear"></div></div><div class="uncode_text_column" ><p>Whatever commercial goals your business has, Opia will tailor a promotional idea to be unique to your needs and innovative to drive action from your target market. By working closely with our clients, we design bespoke promotional solutions that offer the best value for you and your customers.</p>
+<p>Discover more about how we can increase your sales revenue with our different types of disruptive promotion campaigns.</p>
+</div></div></div></div></div></div><script id="script-103828" data-row="script-103828" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-103828"));</script></div></div></div><div data-parent="true" class="vc_row row-container" id="work"><div class="row unequal no-top-padding single-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable" style="min-height: 340px;"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_row row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/cashback-promotions/" title="Cashback Promotions" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/Cashback_Blue.png" width="400" height="400" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Cashback Promotions</h2></div><p>More cost-effective than traditional discounting strategies, cashback promotions increase the purchase incentive while giving greater control over the price position.</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/cashback-promotions/" title="Cashback Promotions">Click here</a></p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="700"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/trade-in-promotions/" title="Trade in Promotions" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/TradeIn_Blue.png" width="400" height="400" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Trade-In Promotions</h2></div><p>An innovative approach to trade-in promotions, where conditional cashbacks or gifts are offered alongside product upgrades to generate urgency and gain market share</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/trade-in-promotions/" title="Trade in Promotions">Click here</a></p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="1000"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/buy-try-promotions/" title="Buy &amp; Try Promotions" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/BuyAndTry_Blue.png" width="400" height="400" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Buy &amp; Try Promotions</h2></div><p>Boost confidence in new product lines and remove barriers to purchase when extending a no-obligation trial period, using our Buy &amp; Try sales promotion strategies.</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/buy-try-promotions/" title="Buy &amp; Try Promotions">Click here</a></p></div></div></div></div></div></div></div></div></div></div><div class="vc_row row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/referral-rewards-programs/" title="Referral &amp; Rewards Programs" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/Referral_Blue.png" width="1667" height="1668" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Referral &amp; Rewards Programs</h2></div><p>Increase brand awareness and customer loyalty, while significantly driving up sales, with our innovative register and refer reward promotions.</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/referral-rewards-programs/" title="Referral &amp; Rewards Programs">Click here</a></p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="700"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/gift-with-purchase/" title="Gift with purchase" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/GiftWithPurchase_Blue.png" width="400" height="400" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Gift with Purchase</h2></div><p>We use consumer insight to design gift promotions that increase the perceived value of your product and engage your most loyal and responsive customers.</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/gift-with-purchase/" title="Gift with purchase">Click here</a></p></div></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_child col-lg-4 single-internal-gutter"><div class="uncol style-light animate_when_almost_visible zoom-in" data-delay="1000"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top icon-media-image" ><div class="icon-box-icon fa-container" style="width:200px;"><a href="https://www.opia.com/sales-promotions/sales-promotion-solutions/instant-wins/" title="Instant Wins" class="text-default-color custom-link"><img src="https://www.opia.com/wp-content/uploads/2020/08/Reward_Blue.png" width="400" height="400" alt="" /></a></div><div class="icon-box-content"><div class="icon-box-heading icon-box-fa-1x"><h2 class="h3">Instant Wins</h2></div><p>Instant win sales promotions create excitement around a product and are often highly visible, increasing the incentive to buy while maximising the impact of the offer on your sales uplift.</p><p class="text-bold"><a class="btn btn-link" href="https://www.opia.com/sales-promotions/sales-promotion-solutions/instant-wins/" title="Instant Wins">Click here</a></p></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><script id="script-179539" data-row="script-179539" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-179539"));</script></div></div></div><div data-parent="true" class="vc_row style-color-rbgr-bg row-container"><div class="row unequal col-no-gutter double-top-padding double-bottom-padding double-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h2 class="h2" ><span>Latest news and insights</span></h2><hr class="separator-break" /></div><div class="clear"></div></div><div class="vc_row row-internal row-container"><div class="row row-child"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_left column_child col-lg-12 single-internal-gutter"><div class="uncol style-light" ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div id="index-435897617" class="isotope-system isotope-general-light">
+									<div class="isotope-wrapper single-gutter">
+			<div class="isotope-container isotope-layout style-masonry isotope-pagination" data-type="masonry" data-layout="masonry" data-lg="1000" data-md="600" data-sm="480" data-vp-height="">
+		<div class="tmb tmb-iso-w4 tmb-iso-h4 tmb-round img-round-xs tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-content-left tmb-image-anim  grid-cat-41 tmb-id-10252 tmb-img-ratio tmb-content-under tmb-media-first">
+						<div class="t-inside style-color-xsdn-bg" ><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="https://www.opia.com/insights/discounts-vs-sales-promotions-vs-offers/" class="pushed" data-lb-index="0"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text double-block-padding"><div class="t-entry t-single-line"></div></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2025/05/11170-blog-21-cover-image-uai-1200x800.jpg" width="1200" height="800" alt="" /></a></div>
+				</div>
+			</div><div class="t-entry-text">
+							<div class="t-entry-text-tc double-block-padding"><div class="t-entry"><p class="t-entry-meta"><span class="t-entry-date">30 November 2026</span></p><h2 class="t-entry-title h3"><a href="https://www.opia.com/insights/discounts-vs-sales-promotions-vs-offers/">Discounts vs Sales Promotions vs Offers: What Is the Difference?</a></h2><div class="t-entry-excerpt"></div></div></div>
+					</div></div>
+					</div><div class="tmb tmb-iso-w4 tmb-iso-h4 tmb-round img-round-xs tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-content-left tmb-image-anim  grid-cat-41 tmb-id-10057 tmb-img-ratio tmb-content-under tmb-media-first">
+						<div class="t-inside style-color-xsdn-bg" ><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="https://www.opia.com/insights/instant-win-promotions-guide/" class="pushed" data-lb-index="1"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text double-block-padding"><div class="t-entry t-single-line"></div></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2025/02/11170-blog-25-cover-image-uai-1200x800.jpg" width="1200" height="800" alt="" /></a></div>
+				</div>
+			</div><div class="t-entry-text">
+							<div class="t-entry-text-tc double-block-padding"><div class="t-entry"><p class="t-entry-meta"><span class="t-entry-date">30 November 2026</span></p><h2 class="t-entry-title h3"><a href="https://www.opia.com/insights/instant-win-promotions-guide/">Instant Win Promotions Guide</a></h2><div class="t-entry-excerpt"></div></div></div>
+					</div></div>
+					</div><div class="tmb tmb-iso-w4 tmb-iso-h4 tmb-round img-round-xs tmb-light tmb-overlay-text-anim tmb-overlay-anim tmb-content-left tmb-image-anim  grid-cat-41 tmb-id-12870 tmb-img-ratio tmb-content-under tmb-media-first">
+						<div class="t-inside style-color-xsdn-bg" ><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="t-entry-visual-cont"><div class="dummy" style="padding-top: 66.7%;"></div><a tabindex="-1" href="https://www.opia.com/insights/console-trade-in-the-launch-window-upgrade/" class="pushed" data-lb-index="2"><div class="t-entry-visual-overlay"><div class="t-entry-visual-overlay-in style-dark-bg" style="opacity: 0.5;"></div></div>
+									<div class="t-overlay-wrap">
+										<div class="t-overlay-inner">
+											<div class="t-overlay-content">
+												<div class="t-overlay-text double-block-padding"><div class="t-entry t-single-line"></div></div></div></div></div><img src="https://www.opia.com/wp-content/uploads/2026/11/blog-37-us-0-cover-image-uai-1200x800.jpg" width="1200" height="800" alt="" /></a></div>
+				</div>
+			</div><div class="t-entry-text">
+							<div class="t-entry-text-tc double-block-padding"><div class="t-entry"><p class="t-entry-meta"><span class="t-entry-date">19 November 2026</span></p><h2 class="t-entry-title h3"><a href="https://www.opia.com/insights/console-trade-in-the-launch-window-upgrade/">Console Trade-In: The Launch-Window Upgrade</a></h2><div class="t-entry-excerpt"></div></div></div>
+					</div></div>
+					</div>		</div>
+
+		</div>
+		</div>
+</div></div></div></div></div></div></div></div></div></div></div></div></div><script id="script-194292" data-row="script-194292" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-194292"));</script></div></div></div><div data-parent="true" class="vc_row style-color-blue-bg row-container"><div class="row unequal col-no-gutter double-top-padding double-bottom-padding penta-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-12 single-internal-gutter"><div class="uncol style-dark animate_when_almost_visible alpha-anim"  data-delay="400"><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h2 class="h2 text-color-xsdn-color" ><span>Get in touch today to find out how we can build your customised campaign</span></h2></div><div class="clear"></div></div><div class="empty-space empty-half" ><span class="empty-space-inner"></span></div>
+<span class="btn-container btn-inline" ><a href="https://www.opia.com/contact-us/" class="custom-link btn border-width-0 btn-default btn-outline btn-top-margin btn-icon-left" title="Contact Us">Contact Us</a></span></div></div></div></div></div><script id="script-169462" data-row="script-169462" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-169462"));</script></div></div></div></div></div>
+						</div>
+					</article>
+								</div><!-- sections container -->
+							</div><!-- page wrapper -->
+												<footer id="colophon" class="site-footer">
+							<div data-parent="true" class="vc_row de-blue row-container"><div class="row col-one-gutter triple-top-padding no-bottom-padding single-h-padding limit-width row-parent"><div class="wpb_row row-inner"><div class="wpb_column pos-top pos-center align_center column_parent col-lg-2 half-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode_text_column" ><p>Mon-Fri 9am &#8211; 6pm</p>
+</div><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h4 class="h3 text-color-xsdn-color" ><span>UK Office</span></h4></div><div class="clear"></div></div><div class="uncode_text_column" ><p>184 Shepherds Bush Road<br />
+London<br />
+W6 7NL</p>
+<p><a href="tel:+4403338884020">+44 (0) 333 888 4020</a></p>
+</div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-2 half-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode_text_column" ><p>Mon-Fri 9am &#8211; 6pm</p>
+</div><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h4 class="h3 text-color-xsdn-color" ><span>US Office</span></h4></div><div class="clear"></div></div><div class="uncode_text_column" ><p>2100 Westshore Drive<br />
+Atlanta, Georgia<br />
+30041, United States</p>
+<p><a href="tel:+16464756456">+1 646 475 6456</a></p>
+</div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-2 half-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode_text_column" ><p>Mon-Fri 9am &#8211; 6pm</p>
+</div><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h4 class="h3 text-color-xsdn-color" ><span>FR Office</span></h4></div><div class="clear"></div></div><div class="uncode_text_column" ><p><a href="tel:+33645923795">+33 (0) 6 45 92 37 95</a></p>
+</div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-2 half-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="uncode_text_column" ><p>Mon-Fri 9am &#8211; 6pm</p>
+</div><div class="vc_custom_heading_wrap "><div class="heading-text el-text" ><h4 class="h3 text-color-xsdn-color" ><span>DE Office</span></h4></div><div class="clear"></div></div><div class="uncode_text_column" ><p><a href="tel:+491716268088">+49 171 6268088</a></p>
+</div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_center column_parent col-lg-2 half-internal-gutter"><div class="uncol style-dark"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"><div class="icon-box icon-box-top" ><div class="icon-box-icon fa-container  social-footer" style="margin-bottom: 0px;"><a href="https://www.linkedin.com/company/opia-ltd" target="_blank" class="text-default-color custom-link"><i class="fa fa-linkedin fa-2x fa-fw"></i></a></div></div><div class="uncode_text_column" ><p><a href="/privacy-notice">Privacy Notice</a><br />
+<a href="https://www.opia.com/terms-of-use/">Terms of use</a><br />
+<a href="https://www.opia.com/accessibility-statement/">Accessibility Statement</a></p>
+</div><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 100px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/08/Approachable_UKAS.webp" width="711" height="451" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode_text_column iso" ><p>11286<br />
+ISO 9001, ISO 14001,<br />
+ISO 27001</p>
+</div><div class="uncode-single-media  text-center"><div class="single-wrapper" style="max-width: 100px;"><div class="tmb tmb-light  tmb-media-first tmb-media-last tmb-content-overlay tmb-no-bg">
+						<div class="t-inside"><div class="t-entry-visual"><div class="t-entry-visual-tc"><div class="uncode-single-media-wrapper">
+									<img src="https://www.opia.com/wp-content/uploads/2020/07/image.png" width="252" height="167" alt=""></div>
+				</div>
+			</div></div>
+					</div></div></div><div class="uncode_text_column iso" ><p>Certificate Number 27474<br />
+ISO 22301</p>
+<p><a href="https://www.opia.com/wp-content/uploads/2024/06/Opia-Carbon-Reduction-Plan-2024.pdf" target="_blank" rel="noopener">Carbon Reduction Plan</a></p>
+</div><div class="uncode-vc-social"><p>&copy; 2026 Opia. <span style="white-space:nowrap;">All rights reserved</span></p></div></div></div></div></div></div><div class="wpb_column pos-top pos-center align_left column_parent col-lg-2 single-internal-gutter"><div class="uncol style-light"  ><div class="uncoltable"><div class="uncell no-block-padding"><div class="uncont"></div></div></div></div></div><script id="script-181380" data-row="script-181380" type="text/javascript" class="vc_controls">UNCODE.initRow(document.getElementById("script-181380"));</script></div></div></div>						</footer>
+											</div><!-- main container -->
+				</div><!-- main wrapper -->
+							</div><!-- box container -->
+		</div><!-- box wrapper -->
+		<div class="style-light footer-scroll-top"><a href="#" class="scroll-top"><i class="fa fa-angle-up fa-stack fa-rounded btn-default btn-hover-nobg"></i></a></div>		<div class="overlay overlay-contentscale style-dark style-dark-bg overlay-search" data-area="search" data-container="box-container">
+			<div class="mmb-container"><div class="menu-close-search mobile-menu-button menu-button-offcanvas mobile-menu-button-dark lines-button x2 overlay-close close" data-area="search" data-container="box-container"><span class="lines"></span></div></div>
+			<div class="search-container">
+</div>
+		</div>
+
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/uncode/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	
+<script type="text/javascript"> _linkedin_partner_id = "4278002"; window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || []; window._linkedin_data_partner_ids.push(_linkedin_partner_id); </script><script type="text/javascript"> (function(l) { if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])}; window.lintrk.q=[]} var s = document.getElementsByTagName("script")[0]; var b = document.createElement("script"); b.type = "text/javascript";b.async = true; b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js"; s.parentNode.insertBefore(b, s);})(window.lintrk); </script> <noscript> <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4278002&fmt=gif" /> </noscript>			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script type="text/html" id="wpb-modifications"></script><script id="pll_cookie_script-js-after">
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=en; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+
+//# sourceURL=pll_cookie_script-js-after
+</script>
+<script id="page-links-to-js" src="https://www.opia.com/wp-content/plugins/page-links-to/dist/new-tab.js?ver=3.4.1"></script>
+<script id="mediaelement-core-js-before">
+var mejsL10n = {"language":"en","strings":{"mejs.download-file":"Download File","mejs.install-flash":"You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https://get.adobe.com/flashplayer/","mejs.fullscreen":"Fullscreen","mejs.play":"Play","mejs.pause":"Pause","mejs.time-slider":"Time Slider","mejs.time-help-text":"Use Left/Right Arrow keys to advance one second, Up/Down arrows to advance ten seconds.","mejs.live-broadcast":"Live Broadcast","mejs.volume-help-text":"Use Up/Down Arrow keys to increase or decrease volume.","mejs.unmute":"Unmute","mejs.mute":"Mute","mejs.volume-slider":"Volume Slider","mejs.video-player":"Video Player","mejs.audio-player":"Audio Player","mejs.captions-subtitles":"Captions/Subtitles","mejs.captions-chapters":"Chapters","mejs.none":"None","mejs.afrikaans":"Afrikaans","mejs.albanian":"Albanian","mejs.arabic":"Arabic","mejs.belarusian":"Belarusian","mejs.bulgarian":"Bulgarian","mejs.catalan":"Catalan","mejs.chinese":"Chinese","mejs.chinese-simplified":"Chinese (Simplified)","mejs.chinese-traditional":"Chinese (Traditional)","mejs.croatian":"Croatian","mejs.czech":"Czech","mejs.danish":"Danish","mejs.dutch":"Dutch","mejs.english":"English","mejs.estonian":"Estonian","mejs.filipino":"Filipino","mejs.finnish":"Finnish","mejs.french":"French","mejs.galician":"Galician","mejs.german":"German","mejs.greek":"Greek","mejs.haitian-creole":"Haitian Creole","mejs.hebrew":"Hebrew","mejs.hindi":"Hindi","mejs.hungarian":"Hungarian","mejs.icelandic":"Icelandic","mejs.indonesian":"Indonesian","mejs.irish":"Irish","mejs.italian":"Italian","mejs.japanese":"Japanese","mejs.korean":"Korean","mejs.latvian":"Latvian","mejs.lithuanian":"Lithuanian","mejs.macedonian":"Macedonian","mejs.malay":"Malay","mejs.maltese":"Maltese","mejs.norwegian":"Norwegian","mejs.persian":"Persian","mejs.polish":"Polish","mejs.portuguese":"Portuguese","mejs.romanian":"Romanian","mejs.russian":"Russian","mejs.serbian":"Serbian","mejs.slovak":"Slovak","mejs.slovenian":"Slovenian","mejs.spanish":"Spanish","mejs.swahili":"Swahili","mejs.swedish":"Swedish","mejs.tagalog":"Tagalog","mejs.thai":"Thai","mejs.turkish":"Turkish","mejs.ukrainian":"Ukrainian","mejs.vietnamese":"Vietnamese","mejs.welsh":"Welsh","mejs.yiddish":"Yiddish"}};
+//# sourceURL=mediaelement-core-js-before
+</script>
+<script id="mediaelement-core-js" src="https://www.opia.com/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17"></script>
+<script id="mediaelement-migrate-js" src="https://www.opia.com/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.5"></script>
+<script id="mediaelement-js-extra">
+var _wpmejsSettings = {"pluginPath":"/wp-includes/js/mediaelement/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
+//# sourceURL=mediaelement-js-extra
+</script>
+<script id="wp-mediaelement-js" src="https://www.opia.com/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.5"></script>
+<script id="uncode-plugins-js" src="https://www.opia.com/wp-content/themes/uncode/library/js/min/plugins.min.js"></script>
+<script id="uncode-app-js" src="https://www.opia.com/wp-content/themes/uncode/library/js/min/app.min.js"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https://www.opia.com/wp-admin/admin-ajax.php","nonce":"a9d1d94d41","i18n":{"added":"Added ","compare":"Compare","loading":"Loading..."},"eael_translate_text":{"required_text":"is a required field","invalid_text":"Invalid","billing_text":"Billing","shipping_text":"Shipping","fg_mfp_counter_text":"of"},"page_permalink":"https://www.opia.com/","cart_redirectition":"","cart_page_url":"","el_breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}};
+//# sourceURL=eael-general-js-extra
+</script>
+<script id="eael-general-js" src="https://www.opia.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.8.9"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.opia.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.opia.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+		<script type="text/javascript">
+			(function() {
+			var t   = document.createElement( 'script' );
+			t.type  = 'text/javascript';
+			t.async = true;
+			t.id    = 'gauges-tracker';
+			t.setAttribute( 'data-site-id', "6a4d0f7d1df1463737dedc6a" );
+			t.src   = "https:\/\/www.opia.com\/wp-content\/mu-host-plugins\/gauges\/ff14df32671034445b2c291f6c96e28d.js";
+			var s = document.getElementsByTagName( 'script' )[0];
+			s.parentNode.insertBefore( t, s );
+			})();
+		</script>
+		
+<script type="text/javascript">
+_linkedin_partner_id = "4278002";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4278002&fmt=gif" />
+</noscript>
+
+</body>
+</html>
+<!--
+	generated 2522 seconds ago
+	generated in 3.669 seconds
+	served from batcache in 0.006 seconds
+	expires in 83878 seconds
+-->

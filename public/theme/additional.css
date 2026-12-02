@@ -1,0 +1,39 @@
+/* WordPress "Additional CSS" from the original page. */
+.vc_row.de-blue.row-container {
+    background: #07004D;
+}
+.vc_row.de-purple.row-container {
+    background: #6E44FF;
+}
+.vc_row.de-grey.row-container {
+    background: #D9D9D9;
+}
+.header-display {
+display: none !important;}
+.de-blue .col-lg-2.half-internal-gutter {
+    width: 20%;
+}
+
+/* Apply 100% width ONLY in the footer on screens smaller than 960px */
+@media (max-width: 959px) {
+  footer .de-blue .col-lg-2.half-internal-gutter,
+  .site-footer .de-blue .col-lg-2.half-internal-gutter {
+    width: 100% !important;
+  }
+}
+#menu-item-12510 i.fa.fa-angle-down.fa-dropdown  {
+    display: none !important;
+}
+ 
+#menu-item-12510>ul>li>ul  {
+    display: block !important;
+    position: relative !important;
+    box-shadow: none !important;
+    padding-left: 5px !important;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+        top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+}
